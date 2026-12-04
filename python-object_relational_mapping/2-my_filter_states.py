@@ -10,9 +10,14 @@ import MySQLdb
 def main():
     """Print matching states in ascending ID order."""
     username, password, database, state_name = sys.argv[1:]
-    with closing(MySQLdb.connect(host="localhost", port=3306,
-                                 user=username, passwd=password,
-                                 db=database, charset="utf8mb4")) as connection:
+    with closing(MySQLdb.connect(
+        host="localhost",
+        port=3306,
+        user=username,
+        passwd=password,
+        db=database,
+        charset="utf8mb4",
+    )) as connection:
         with closing(connection.cursor()) as cursor:
             query = (
                 "SELECT id, name FROM states "
