@@ -1,17 +1,10 @@
 fetch('https://swapi-api.hbtn.io/api/films/?format=json')
-  .then(response => {
-    if (!response.ok) {
-      throw new Error('Could not load the movies');
-    }
-    return response.json();
-  })
+  .then(response => response.json())
   .then(data => {
     const list = document.querySelector('#list_movies');
-
-    for (const movie of data.results) {
+    data.results.forEach(movie => {
       const item = document.createElement('li');
       item.textContent = movie.title;
       list.appendChild(item);
-    }
-  })
-  .catch(error => console.error(error));
+    });
+  });
