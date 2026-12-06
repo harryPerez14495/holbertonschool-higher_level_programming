@@ -1,101 +1,58 @@
-JavaScript - DOM Manipulation
+# JavaScript - DOM Manipulation
 
-Description
+## Description
 
-This project introduces JavaScript DOM manipulation, event handling, asynchronous programming, and interaction with external APIs using the Fetch API.
+This project introduces JavaScript DOM manipulation,
+event handling, asynchronous programming, and
+interaction with external APIs using the Fetch API.
 
-Learning Objectives
+## Learning Objectives
 
-Select HTML elements using JavaScript.
+- Select HTML elements using JavaScript.
+- Modify HTML content and CSS styles.
+- Add, remove, and toggle CSS classes.
+- Create and remove HTML elements.
+- Handle user events.
+- Use the Fetch API and Promises.
+- Fetch and display JSON data.
+- Use the DOMContentLoaded event.
+- Follow Semistandard guidelines.
 
-Modify HTML content and CSS styles.
+## Project Files
 
-Add, remove, and toggle CSS classes.
+| File | Description |
+| --- | --- |
+| 0-script.js | Changes the header text color to red. |
+| 1-script.js | Changes the header color when clicked. |
+| 2-script.js | Adds the red CSS class to the header. |
+| 3-script.js | Toggles red and green classes. |
+| 4-script.js | Adds elements to a list. |
+| 5-script.js | Updates the header text. |
+| 6-script.js | Fetches a Star Wars character name. |
+| 7-script.js | Displays Star Wars movie titles. |
+| 8-script.js | Displays a French greeting. |
+| 100-script.js | Adds, removes, and clears list elements. |
+| 101-script.js | Translates greetings by language. |
 
-Create and remove HTML elements.
+## Technologies
 
-Handle user events.
+- JavaScript
+- HTML5
+- CSS3
+- DOM API
+- Fetch API
+- JSON
+- Semistandard
+- Git and GitHub
 
-Use the Fetch API and Promises.
+## Repository
 
-Fetch and display JSON data.
+https://github.com/harryPerez14495/holbertonschool-higher_level_programming
 
-Use the DOMContentLoaded event.
+## Author
 
-Write JavaScript code following Semistandard guidelines.
+**Harry Perez**
 
-Project Files
-
-File
-
-Description
-
-0-script.js
-
-Changes the header text color to red.
-
-1-script.js
-
-Changes the header color when clicked.
-
-2-script.js
-
-Adds the red CSS class to the header.
-
-3-script.js
-
-Toggles between red and green classes.
-
-4-script.js
-
-Adds elements to a list.
-
-5-script.js
-
-Updates the header text.
-
-6-script.js
-
-Fetches a Star Wars character name.
-
-7-script.js
-
-Fetches and displays Star Wars movie titles.
-
-8-script.js
-
-Fetches and displays a French greeting.
-
-100-script.js
-
-Adds, removes, and clears list elements.
-
-101-script.js
-
-Translates greetings based on the selected language.
-
-Technologies
-
-JavaScript
-
-HTML5
-
-CSS3
-
-DOM API
-
-Fetch API
-
-JSON
-
-Semistandard
-
-Git and GitHub
-
-Author
-
-Harry Perez
-
-Holberton School - Cohort 30
-
-Puerto Rico
+- Holberton School
+- Cohort 30
+- Puerto Rico
