@@ -1,8 +1,5 @@
-const addItem = document.querySelector('#add_item');
-const list = document.querySelector('ul.my_list');
-
-addItem.addEventListener('click', () => {
+document.querySelector('#add_item').addEventListener('click', function () {
   const item = document.createElement('li');
   item.textContent = 'Item';
-  list.appendChild(item);
+  document.querySelector('ul.my_list').appendChild(item);
 });
