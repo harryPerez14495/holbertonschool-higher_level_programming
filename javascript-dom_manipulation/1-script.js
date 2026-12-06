@@ -1,6 +1,3 @@
-const redHeader = document.querySelector('#red_header');
-const header = document.querySelector('header');
-
-redHeader.addEventListener('click', () => {
-  header.style.color = '#FF0000';
+document.querySelector('#red_header').addEventListener('click', function () {
+  document.querySelector('header').style.color = '#FF0000';
 });
