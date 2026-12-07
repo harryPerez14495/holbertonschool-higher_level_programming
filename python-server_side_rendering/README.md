@@ -19,7 +19,10 @@ Flask, and the Jinja templating engine.
 | File | Description |
 | --- | --- |
 | task_00_intro.py | Generates personalized invitations. |
-
+| task_01_jinja.py | Renders web pages using Flask and Jinja. |
+| task_02_logic.py | Displays dynamic items using JSON and Jinja. |
+| items.json | Stores the list of items. |
+| templates/items.html | Renders items using loops and conditions. |
 ## Technologies
 
 - Python
